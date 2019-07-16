@@ -1,0 +1,1 @@
+To see what the custom Maperitive rendering ruleset looks like in use, a current version of the map can be found [here](http://fav.me/ddbtbbg).
